@@ -4,10 +4,7 @@ permissions:
   contents: write
 
 on:
-  schedule:
-    # Run every Friday at 1 PM UTC
-    - cron: '0 13 * * 5'
-  # Allow manual triggering
+  # Scheduled trigger disabled; run manually from the Actions tab.
   workflow_dispatch:
 
 jobs:
